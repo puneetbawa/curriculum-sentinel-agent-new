@@ -1,0 +1,38 @@
+B.Tech. Computer Science and Engineering
+Semester I
+CSE101 Programming Fundamentals 4
+MAT101 Engineering Mathematics I 4
+HSS101 Communication Skills 3
+
+Semester II
+CSE102 Data Structures 4
+MAT102 Engineering Mathematics II 4
+EVS101 Environmental Studies 2
+
+Semester III
+CSE201 Database Management Systems 4
+CSE202 Operating Systems 4
+CSE203 Computer Networks 4
+
+Semester IV
+CSE204 Design and Analysis of Algorithms 4
+CSE205 Software Engineering 3
+CSE206 Artificial Intelligence 4
+
+Semester V
+CSE301 Machine Learning 4
+CSE302 Cybersecurity 3
+CSE303 Research Methodology 2
+
+Semester VI
+CSE304 Deep Learning 4
+CSE305 Cloud Computing 3
+CSE306 Internship 4
+
+Semester VII
+CSE401 Capstone Project I 6
+HSS401 Entrepreneurship and Innovation 3
+
+Semester VIII
+CSE402 Capstone Project II 8
+HSS402 Professional Ethics and Human Values 2
