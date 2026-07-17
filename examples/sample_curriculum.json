@@ -1,0 +1,110 @@
+{
+  "programme": {
+    "name": "B.Tech Computer Science and Engineering",
+    "duration_years": 4,
+    "total_credits": 12,
+    "programme_outcomes": [],
+    "programme_specific_outcomes": []
+  },
+  "semesters": [
+    {
+      "number": 1,
+      "expected_credits": 4,
+      "courses": [
+        {
+          "code": "CSE101",
+          "title": "Programming Fundamentals",
+          "credits": 4,
+          "lecture_hours": 3,
+          "practical_hours": 2,
+          "prerequisites": [],
+          "course_outcomes": [
+            {
+              "code": "CO1",
+              "statement": "Understand basic programming concepts",
+              "bloom_level": "Understand"
+            },
+            {
+              "code": "CO2",
+              "statement": "Apply programming constructs to solve elementary problems",
+              "bloom_level": "Apply"
+            }
+          ],
+          "units": [
+            {
+              "number": 1,
+              "title": "Programming Basics",
+              "topics": [
+                "variables",
+                "data types",
+                "control flow"
+              ],
+              "hours": 10
+            }
+          ],
+          "assessments": [
+            {
+              "name": "Programming Assignment",
+              "marks": 20,
+              "outcome_codes": [
+                "CO2"
+              ],
+              "assessment_type": "Assignment"
+            }
+          ],
+          "mappings": []
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "expected_credits": 4,
+      "courses": [
+        {
+          "code": "CSE201",
+          "title": "Data Structures",
+          "credits": 4,
+          "lecture_hours": 3,
+          "practical_hours": 2,
+          "prerequisites": [
+            "CSE101"
+          ],
+          "course_outcomes": [
+            {
+              "code": "CO1",
+              "statement": "Implement linear and non-linear data structures",
+              "bloom_level": "Apply"
+            }
+          ],
+          "units": [
+            {
+              "number": 1,
+              "title": "Linear Structures",
+              "topics": [
+                "arrays",
+                "linked lists",
+                "stacks",
+                "queues"
+              ],
+              "hours": 12
+            }
+          ],
+          "assessments": [
+            {
+              "name": "Lab Evaluation",
+              "marks": 30,
+              "outcome_codes": [
+                "CO1"
+              ],
+              "assessment_type": "Practical"
+            }
+          ],
+          "mappings": []
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source_file": "example"
+  }
+}

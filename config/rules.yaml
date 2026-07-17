@@ -1,0 +1,22 @@
+rules:
+  credit_mismatch:
+    enabled: true
+    severity: HIGH
+  duplicate_course_code:
+    enabled: true
+    severity: HIGH
+  non_measurable_outcome:
+    enabled: true
+    severity: MEDIUM
+  invalid_prerequisite:
+    enabled: true
+    severity: CRITICAL
+  unassessed_outcome:
+    enabled: true
+    severity: HIGH
+  semester_credit_tolerance:
+    enabled: true
+    tolerance: 4
+  course_similarity_threshold:
+    enabled: true
+    threshold: 88
